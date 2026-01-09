@@ -20,4 +20,4 @@ jobs:
 
       - name: Clean Up
         if: always()
-        run: make clean
+        run: make clean 
